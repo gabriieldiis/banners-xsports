@@ -48,7 +48,8 @@ a.d:hover,a.d:focus-visible{background:var(--red);opacity:1}
 
 /* Atalho para buscar logos */
 .panel{margin-bottom:20px}
-.ref{display:flex;align-items:center;gap:16px;margin-bottom:56px;padding:18px 24px;border-radius:20px;background:var(--navy);color:#fff;transition:background .15s,transform .15s}
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin-bottom:56px}
+.ref{display:flex;align-items:center;gap:16px;padding:18px 24px;border-radius:20px;background:var(--navy);color:#fff;transition:background .15s,transform .15s}
 .ref:hover{background:#262f58;transform:translateY(-2px)}
 .ref-ico{flex:none;width:46px;height:46px;border-radius:50%;background:var(--red);display:grid;place-items:center}
 .ref-ico svg{width:22px;height:22px}
