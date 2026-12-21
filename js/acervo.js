@@ -5759,5 +5759,39 @@ const ACERVO = [
    "pre-desk": "Dezembro/20-12/Manchester City x Everton - Inglês Feminino/pre-jogo-desk.jpg",
    "pre-mob": "Dezembro/20-12/Manchester City x Everton - Inglês Feminino/pre-jogo-mb.jpg"
   }
+ },
+ {
+  "data": "2026-12-21",
+  "pasta": "Dezembro/21-12/Al Ittihad x Al Shabab",
+  "confronto": "Al Ittihad x Al Shabab",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/21-12/Al Ittihad x Al Shabab/ao-vivo-desk.png",
+   "live-mob": "Dezembro/21-12/Al Ittihad x Al Shabab/ao-vivo-mb.png",
+   "pre-desk": "Dezembro/21-12/Al Ittihad x Al Shabab/pre-jogo-desk.png",
+   "pre-mob": "Dezembro/21-12/Al Ittihad x Al Shabab/pre-jogo-mb.png"
+  }
+ },
+ {
+  "data": "2026-12-21",
+  "pasta": "Dezembro/21-12/NBB - NOVO BASQUETE BRASIL 2015 Brasília x Bauru",
+  "confronto": "NOVO BASQUETE BRASIL 2015 Brasília x Bauru",
+  "campeonato": "NBB",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/21-12/NBB - NOVO BASQUETE BRASIL 2015 Brasília x Bauru/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/21-12/NBB - NOVO BASQUETE BRASIL 2015 Brasília x Bauru/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/21-12/NBB - NOVO BASQUETE BRASIL 2015 Brasília x Bauru/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/21-12/NBB - NOVO BASQUETE BRASIL 2015 Brasília x Bauru/pre-jogo-mb.jpg"
+  }
  }
 ];
