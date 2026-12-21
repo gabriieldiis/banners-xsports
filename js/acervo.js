@@ -3609,8 +3609,6 @@ const ACERVO = [
    "pre-mob": "Novembro/10-11/LIBERTADORES FEMININA DE FUTSAL Llaneros (COL) x Stein Cascavel/pre-jogo-mb.jpg"
   }
  },
-
-
  {
   "data": "2026-11-11",
   "pasta": "Novembro/11-11/Basquete",
@@ -3622,15 +3620,11 @@ const ACERVO = [
    "live"
   ],
   "src": {
-   "live-desk": "Novembro/11-11/Basquete/pre-jogo-desk.jpg",
+   "live-desk": "Novembro/11-11/Basquete/ao-vivo-desk.jpg",
    "pre-desk": "Novembro/11-11/Basquete/pre-jogo-desk.jpg",
-   "live-mob": "Novembro/11-11/Basquete/pre-jogo-mb.jpg",
-   "pre-mob": "Novembro/11-11/Basquete/pre-jogo-mb copiar.jpg"
+   "pre-mob": "Novembro/11-11/Basquete/pre-jogo-mb.jpg"
   }
  },
-
-
- 
  {
   "data": "2026-11-11",
   "pasta": "Novembro/11-11/Copa do Brasil feminina Final",
@@ -3643,19 +3637,32 @@ const ACERVO = [
   ],
   "src": {
    "live-desk": "Novembro/11-11/Copa do Brasil feminina Final/ao-vivo-desk.jpg",
-   "pre-desk": "Novembro/11-11/Copa do Brasil feminina Final/pre-jogo-desk.jpg",
    "live-mob": "Novembro/11-11/Copa do Brasil feminina Final/ao-vivo-mb.jpg",
-   "pre-mob": "Novembro/11-11/Copa do Brasil feminina Final/ao-vivo-mb copiar.jpg"
+   "pre-desk": "Novembro/11-11/Copa do Brasil feminina Final/pre-jogo-desk.jpg"
   }
  },
-
- 
-
-  {
+ {
+  "data": "2026-11-11",
+  "pasta": "Novembro/11-11/LIBERTADORES FEMININA DE FUTSAL Ferro Carril Oeste x Peñarol",
+  "confronto": "LIBERTADORES FEMININA DE FUTSAL Ferro Carril Oeste x Peñarol",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/11-11/LIBERTADORES FEMININA DE FUTSAL Ferro Carril Oeste x Peñarol/pre-jogo-desk ao vivo.jpg",
+   "pre-desk": "Novembro/11-11/LIBERTADORES FEMININA DE FUTSAL Ferro Carril Oeste x Peñarol/pre-jogo-desk.jpg",
+   "live-mob": "Novembro/11-11/LIBERTADORES FEMININA DE FUTSAL Ferro Carril Oeste x Peñarol/pre-jogo-mb ao vivo.jpg",
+   "pre-mob": "Novembro/11-11/LIBERTADORES FEMININA DE FUTSAL Ferro Carril Oeste x Peñarol/pre-jogo-mb.jpg"
+  }
+ },
+ {
   "data": "2026-11-11",
   "pasta": "Novembro/11-11/LIBERTADORES FEMININA DE FUTSAL Stein Cascavel x Exa Ysaty (PAR)",
-  "confronto": "LIBERTADORES FEMININA DE FUTSAL Stein Cascavel x Exa Ysaty (PAR)",
-  "campeonato": "",
+  "confronto": "LIBERTADORES FEMININA DE FUTSAL Stein Cascavel x Exa Ysaty",
+  "campeonato": "PAR",
   "hora": "",
   "versoes": [
    "pre",
@@ -3668,11 +3675,6 @@ const ACERVO = [
    "pre-mob": "Novembro/11-11/LIBERTADORES FEMININA DE FUTSAL Stein Cascavel x Exa Ysaty (PAR)/pre-jogo-mb.jpg"
   }
  },
-
-
-
-
-
  {
   "data": "2026-11-12",
   "pasta": "Novembro/12-11/EUROLIGA DE BASQUETE Real Madrid x Estrela Vermelha",
@@ -3924,8 +3926,7 @@ const ACERVO = [
   "src": {
    "live-desk": "Novembro/15-11/3-Copa do Brasil Feminina - FINAL Internacional x Flamengo/ao-vivo-desk.jpg",
    "live-mob": "Novembro/15-11/3-Copa do Brasil Feminina - FINAL Internacional x Flamengo/ao-vivo-mb.jpg",
-   "pre-desk": "Novembro/15-11/3-Copa do Brasil Feminina - FINAL Internacional x Flamengo/pre-jogo-desk.jpg",
-   "pre-mob": "Novembro/15-11/3-Copa do Brasil Feminina - FINAL Internacional x Flamengo/ao-vivo-mb copiar.jpg"
+   "pre-desk": "Novembro/15-11/3-Copa do Brasil Feminina - FINAL Internacional x Flamengo/pre-jogo-desk.jpg"
   }
  },
  {
@@ -4601,6 +4602,1162 @@ const ACERVO = [
    "live-mob": "Novembro/27-11/SURF BRASIL PRO Etapa da Guarda do Embaú Dia 7/ao-vivo-mb.jpg",
    "pre-desk": "Novembro/27-11/SURF BRASIL PRO Etapa da Guarda do Embaú Dia 7/pre-jogo-desk.jpg",
    "pre-mob": "Novembro/27-11/SURF BRASIL PRO Etapa da Guarda do Embaú Dia 7/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-28",
+  "pasta": "Novembro/28-11/CAMPEONATO SAUDITA - Al Hazem x Al Nassr",
+  "confronto": "Al Hazem x Al Nassr",
+  "campeonato": "CAMPEONATO SAUDITA",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/28-11/CAMPEONATO SAUDITA - Al Hazem x Al Nassr/AO-VIVO-DESK.jpg",
+   "live-mob": "Novembro/28-11/CAMPEONATO SAUDITA - Al Hazem x Al Nassr/AO-VIVO-MB.jpg",
+   "pre-desk": "Novembro/28-11/CAMPEONATO SAUDITA - Al Hazem x Al Nassr/PRÉ-JOGO-DESK.jpg",
+   "pre-mob": "Novembro/28-11/CAMPEONATO SAUDITA - Al Hazem x Al Nassr/PRÉ-JOGO-MB.jpg"
+  }
+ },
+ {
+  "data": "2026-11-28",
+  "pasta": "Novembro/28-11/CAMPEONATO RUSSO CSKA x Zenit",
+  "confronto": "CAMPEONATO RUSSO CSKA x Zenit",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/28-11/CAMPEONATO RUSSO CSKA x Zenit/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/28-11/CAMPEONATO RUSSO CSKA x Zenit/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/28-11/CAMPEONATO RUSSO CSKA x Zenit/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/28-11/CAMPEONATO RUSSO CSKA x Zenit/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-28",
+  "pasta": "Novembro/28-11/LNF Silver - FINAL - Chopinzinho x Vasco da Gama",
+  "confronto": "Chopinzinho x Vasco da Gama",
+  "campeonato": "LNF Silver · FINAL",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/28-11/LNF Silver - FINAL - Chopinzinho x Vasco da Gama/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/28-11/LNF Silver - FINAL - Chopinzinho x Vasco da Gama/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/28-11/LNF Silver - FINAL - Chopinzinho x Vasco da Gama/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/28-11/LNF Silver - FINAL - Chopinzinho x Vasco da Gama/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-28",
+  "pasta": "Novembro/28-11/PSG X Lorient (16-45) - Frances",
+  "confronto": "PSG X Lorient (16-45)",
+  "campeonato": "Frances",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/28-11/PSG X Lorient (16-45) - Frances/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/28-11/PSG X Lorient (16-45) - Frances/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/28-11/PSG X Lorient (16-45) - Frances/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/28-11/PSG X Lorient (16-45) - Frances/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-28",
+  "pasta": "Novembro/28-11/SURF BRASIL PRO Etapa da Guarda do Embaú Dia 8",
+  "confronto": "SURF BRASIL PRO Etapa da Guarda do Embaú Dia 8",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/28-11/SURF BRASIL PRO Etapa da Guarda do Embaú Dia 8/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/28-11/SURF BRASIL PRO Etapa da Guarda do Embaú Dia 8/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/28-11/SURF BRASIL PRO Etapa da Guarda do Embaú Dia 8/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/28-11/SURF BRASIL PRO Etapa da Guarda do Embaú Dia 8/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-28",
+  "pasta": "Novembro/28-11/VfB Stuttgart X Frankfurt - Alemao",
+  "confronto": "VfB Stuttgart X Frankfurt",
+  "campeonato": "Alemao",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/28-11/VfB Stuttgart X Frankfurt - Alemao/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/28-11/VfB Stuttgart X Frankfurt - Alemao/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/28-11/VfB Stuttgart X Frankfurt - Alemao/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/28-11/VfB Stuttgart X Frankfurt - Alemao/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-29",
+  "pasta": "Novembro/29-11/campeonato frances",
+  "confronto": "campeonato frances",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/29-11/campeonato frances/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/29-11/campeonato frances/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/29-11/campeonato frances/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/29-11/campeonato frances/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-29",
+  "pasta": "Novembro/29-11/libertadores-areia",
+  "confronto": "libertadores-areia",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/29-11/libertadores-areia/pre-jogo-desk ao vivo.jpg",
+   "pre-desk": "Novembro/29-11/libertadores-areia/pre-jogo-desk.jpg",
+   "live-mob": "Novembro/29-11/libertadores-areia/pre-jogo-mb ao vivo.jpg",
+   "pre-mob": "Novembro/29-11/libertadores-areia/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-29",
+  "pasta": "Novembro/29-11/russo",
+  "confronto": "russo",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/29-11/russo/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/29-11/russo/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/29-11/russo/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/29-11/russo/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-29",
+  "pasta": "Novembro/29-11/stu",
+  "confronto": "stu",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/29-11/stu/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/29-11/stu/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/29-11/stu/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/29-11/stu/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-29",
+  "pasta": "Novembro/29-11/surf",
+  "confronto": "surf",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/29-11/surf/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/29-11/surf/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/29-11/surf/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/29-11/surf/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-30",
+  "pasta": "Novembro/30-11/CAMPEONATO RUSSO Fakel x Spartak Moscou",
+  "confronto": "CAMPEONATO RUSSO Fakel x Spartak Moscou",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/30-11/CAMPEONATO RUSSO Fakel x Spartak Moscou/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/30-11/CAMPEONATO RUSSO Fakel x Spartak Moscou/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/30-11/CAMPEONATO RUSSO Fakel x Spartak Moscou/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/30-11/CAMPEONATO RUSSO Fakel x Spartak Moscou/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-30",
+  "pasta": "Novembro/30-11/LIBERTADORES DE FUTEBOL DE AREIA C.A. Argentino x Juventus-SC",
+  "confronto": "LIBERTADORES DE FUTEBOL DE AREIA C.A. Argentino x Juventus-SC",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/30-11/LIBERTADORES DE FUTEBOL DE AREIA C.A. Argentino x Juventus-SC/pre-jogo-desk ao vivo.jpg",
+   "pre-desk": "Novembro/30-11/LIBERTADORES DE FUTEBOL DE AREIA C.A. Argentino x Juventus-SC/pre-jogo-desk.jpg",
+   "live-mob": "Novembro/30-11/LIBERTADORES DE FUTEBOL DE AREIA C.A. Argentino x Juventus-SC/pre-jogo-mb ao vivo.jpg",
+   "pre-mob": "Novembro/30-11/LIBERTADORES DE FUTEBOL DE AREIA C.A. Argentino x Juventus-SC/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-30",
+  "pasta": "Novembro/30-11/LIBERTADORES DE FUTEBOL DE AREIA Tito Drago (PER) x América-RN",
+  "confronto": "LIBERTADORES DE FUTEBOL DE AREIA Tito Drago (PER) x América-RN",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/30-11/LIBERTADORES DE FUTEBOL DE AREIA Tito Drago (PER) x América-RN/pre-jogo-desk ao vivo.jpg",
+   "pre-desk": "Novembro/30-11/LIBERTADORES DE FUTEBOL DE AREIA Tito Drago (PER) x América-RN/pre-jogo-desk.jpg",
+   "live-mob": "Novembro/30-11/LIBERTADORES DE FUTEBOL DE AREIA Tito Drago (PER) x América-RN/pre-jogo-mb ao vivo.jpg",
+   "pre-mob": "Novembro/30-11/LIBERTADORES DE FUTEBOL DE AREIA Tito Drago (PER) x América-RN/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-11-30",
+  "pasta": "Novembro/30-11/PAULISTÃO SUB-20 Final Palmeiras x Corinthians",
+  "confronto": "PAULISTÃO SUB-20 Final Palmeiras x Corinthians",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Novembro/30-11/PAULISTÃO SUB-20 Final Palmeiras x Corinthians/ao-vivo-desk.jpg",
+   "live-mob": "Novembro/30-11/PAULISTÃO SUB-20 Final Palmeiras x Corinthians/ao-vivo-mb.jpg",
+   "pre-desk": "Novembro/30-11/PAULISTÃO SUB-20 Final Palmeiras x Corinthians/pre-jogo-desk.jpg",
+   "pre-mob": "Novembro/30-11/PAULISTÃO SUB-20 Final Palmeiras x Corinthians/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-01",
+  "pasta": "Dezembro/01-12/COPA EUROPEIA DE VÔLEI FEMININO Zok Ub x Porto",
+  "confronto": "COPA EUROPEIA DE VÔLEI FEMININO Zok Ub x Porto",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/01-12/COPA EUROPEIA DE VÔLEI FEMININO Zok Ub x Porto/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/01-12/COPA EUROPEIA DE VÔLEI FEMININO Zok Ub x Porto/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/01-12/COPA EUROPEIA DE VÔLEI FEMININO Zok Ub x Porto/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/01-12/COPA EUROPEIA DE VÔLEI FEMININO Zok Ub x Porto/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-01",
+  "pasta": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA América-RN x Guaicamacuto (VEN)",
+  "confronto": "LIBERTADORES DE FUTEBOL DE AREIA América-RN x Guaicamacuto",
+  "campeonato": "VEN",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA América-RN x Guaicamacuto (VEN)/pre-jogo-desk ao vivo.jpg",
+   "pre-desk": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA América-RN x Guaicamacuto (VEN)/pre-jogo-desk.jpg",
+   "live-mob": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA América-RN x Guaicamacuto (VEN)/pre-jogo-mb ao vivo.jpg",
+   "pre-mob": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA América-RN x Guaicamacuto (VEN)/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-01",
+  "pasta": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA Juventus-SC x Bullers (CHI)",
+  "confronto": "LIBERTADORES DE FUTEBOL DE AREIA Juventus-SC x Bullers",
+  "campeonato": "CHI",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA Juventus-SC x Bullers (CHI)/pre-jogo-desk ao vivo.jpg",
+   "pre-desk": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA Juventus-SC x Bullers (CHI)/pre-jogo-desk.jpg",
+   "live-mob": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA Juventus-SC x Bullers (CHI)/pre-jogo-mb ao vivo.jpg",
+   "pre-mob": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA Juventus-SC x Bullers (CHI)/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-01",
+  "pasta": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA Vasco da Gama x Sportivo Cerrito (URU)",
+  "confronto": "LIBERTADORES DE FUTEBOL DE AREIA Vasco da Gama x Sportivo Cerrito",
+  "campeonato": "URU",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA Vasco da Gama x Sportivo Cerrito (URU)/pre-jogo-desk ao vivo.jpg",
+   "pre-desk": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA Vasco da Gama x Sportivo Cerrito (URU)/pre-jogo-desk.jpg",
+   "live-mob": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA Vasco da Gama x Sportivo Cerrito (URU)/pre-jogo-mb ao vivo.jpg",
+   "pre-mob": "Dezembro/01-12/LIBERTADORES DE FUTEBOL DE AREIA Vasco da Gama x Sportivo Cerrito (URU)/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-02",
+  "pasta": "Dezembro/02-12/CHAMPIONS LEAGUE DE VÔLEI FEMININO Dresden x Conegliano",
+  "confronto": "CHAMPIONS LEAGUE DE VÔLEI FEMININO Dresden x Conegliano",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/02-12/CHAMPIONS LEAGUE DE VÔLEI FEMININO Dresden x Conegliano/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/02-12/CHAMPIONS LEAGUE DE VÔLEI FEMININO Dresden x Conegliano/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/02-12/CHAMPIONS LEAGUE DE VÔLEI FEMININO Dresden x Conegliano/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/02-12/CHAMPIONS LEAGUE DE VÔLEI FEMININO Dresden x Conegliano/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-02",
+  "pasta": "Dezembro/02-12/COPA ARGENTINA Final Boca Juniors x Platense",
+  "confronto": "COPA ARGENTINA Final Boca Juniors x Platense",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/02-12/COPA ARGENTINA Final Boca Juniors x Platense/ao-vivo_desk.png",
+   "live-mob": "Dezembro/02-12/COPA ARGENTINA Final Boca Juniors x Platense/ao-vivo_mob.png",
+   "pre-desk": "Dezembro/02-12/COPA ARGENTINA Final Boca Juniors x Platense/pre-jogo_desk.jpg",
+   "pre-mob": "Dezembro/02-12/COPA ARGENTINA Final Boca Juniors x Platense/pre-jogo_mob.png"
+  }
+ },
+ {
+  "data": "2026-12-03",
+  "pasta": "Dezembro/03-12/Al Hilal x Diriyah",
+  "confronto": "Al Hilal x Diriyah",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/03-12/Al Hilal x Diriyah/ao-vivo-desk.png",
+   "live-mob": "Dezembro/03-12/Al Hilal x Diriyah/ao-vivo-mb.png",
+   "pre-desk": "Dezembro/03-12/Al Hilal x Diriyah/pre-jogo-desk.png",
+   "pre-mob": "Dezembro/03-12/Al Hilal x Diriyah/pre-jogo-mb.png"
+  }
+ },
+ {
+  "data": "2026-12-03",
+  "pasta": "Dezembro/03-12/Real Madrid x Barcelona",
+  "confronto": "Real Madrid x Barcelona",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/03-12/Real Madrid x Barcelona/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/03-12/Real Madrid x Barcelona/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/03-12/Real Madrid x Barcelona/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/03-12/Real Madrid x Barcelona/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-04",
+  "pasta": "Dezembro/04-12/3-CAMPEONATO FRANCÊS Toulouse x PSG",
+  "confronto": "CAMPEONATO FRANCÊS Toulouse x PSG",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/04-12/3-CAMPEONATO FRANCÊS Toulouse x PSG/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/04-12/3-CAMPEONATO FRANCÊS Toulouse x PSG/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/04-12/3-CAMPEONATO FRANCÊS Toulouse x PSG/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/04-12/3-CAMPEONATO FRANCÊS Toulouse x PSG/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-04",
+  "pasta": "Dezembro/04-12/2-CAMPEONATO SAUDITA Al Nassr x Al Qadsiah",
+  "confronto": "CAMPEONATO SAUDITA Al Nassr x Al Qadsiah",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/04-12/2-CAMPEONATO SAUDITA Al Nassr x Al Qadsiah/AO-VIVO-DESK.jpg",
+   "live-mob": "Dezembro/04-12/2-CAMPEONATO SAUDITA Al Nassr x Al Qadsiah/AO-VIVO-MB.jpg",
+   "pre-desk": "Dezembro/04-12/2-CAMPEONATO SAUDITA Al Nassr x Al Qadsiah/PRÉ-JOGO-DESK.jpg",
+   "pre-mob": "Dezembro/04-12/2-CAMPEONATO SAUDITA Al Nassr x Al Qadsiah/PRÉ-JOGO-MB.jpg"
+  }
+ },
+ {
+  "data": "2026-12-04",
+  "pasta": "Dezembro/04-12/1-CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Primeira Fase",
+  "confronto": "CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Primeira Fase",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/04-12/1-CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Primeira Fase/hat-ao-vivo.jpg",
+   "live-mob": "Dezembro/04-12/1-CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Primeira Fase/hat-mb-ao-vivo.jpg",
+   "pre-mob": "Dezembro/04-12/1-CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Primeira Fase/hat-mb-pré.jpg",
+   "pre-desk": "Dezembro/04-12/1-CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Primeira Fase/hat-pre-jogo.jpg"
+  }
+ },
+ {
+  "data": "2026-12-05",
+  "pasta": "Dezembro/05-12/Bayer Leverkusen X Borussia Mönchengladbach - Campeonato alemão",
+  "confronto": "Bayer Leverkusen X Borussia Mönchengladbach",
+  "campeonato": "Campeonato alemão",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/05-12/Bayer Leverkusen X Borussia Mönchengladbach - Campeonato alemão/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/05-12/Bayer Leverkusen X Borussia Mönchengladbach - Campeonato alemão/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/05-12/Bayer Leverkusen X Borussia Mönchengladbach - Campeonato alemão/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/05-12/Bayer Leverkusen X Borussia Mönchengladbach - Campeonato alemão/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-05",
+  "pasta": "Dezembro/05-12/Circuito de Volei Brasileiro - Semifinal",
+  "confronto": "Circuito de Volei Brasileiro - Semifinal",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/05-12/Circuito de Volei Brasileiro - Semifinal/hat-ao-vivo.jpg",
+   "live-mob": "Dezembro/05-12/Circuito de Volei Brasileiro - Semifinal/hat-mb-ao-vivo.jpg",
+   "pre-mob": "Dezembro/05-12/Circuito de Volei Brasileiro - Semifinal/hat-mb-pré.jpg",
+   "pre-desk": "Dezembro/05-12/Circuito de Volei Brasileiro - Semifinal/hat-pre-jogo.jpg"
+  }
+ },
+ {
+  "data": "2026-12-05",
+  "pasta": "Dezembro/05-12/Lille X Auxerre - Campeonato Frances",
+  "confronto": "Lille X Auxerre",
+  "campeonato": "Campeonato Frances",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/05-12/Lille X Auxerre - Campeonato Frances/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/05-12/Lille X Auxerre - Campeonato Frances/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/05-12/Lille X Auxerre - Campeonato Frances/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/05-12/Lille X Auxerre - Campeonato Frances/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-05",
+  "pasta": "Dezembro/05-12/Magnus X Joinville - LNF (final)",
+  "confronto": "Magnus X Joinville",
+  "campeonato": "LNF (final)",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/05-12/Magnus X Joinville - LNF (final)/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/05-12/Magnus X Joinville - LNF (final)/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/05-12/Magnus X Joinville - LNF (final)/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/05-12/Magnus X Joinville - LNF (final)/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-05",
+  "pasta": "Dezembro/05-12/Paris FC X Le Mans - Campeonato Frances",
+  "confronto": "Paris FC X Le Mans",
+  "campeonato": "Campeonato Frances",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/05-12/Paris FC X Le Mans - Campeonato Frances/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/05-12/Paris FC X Le Mans - Campeonato Frances/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/05-12/Paris FC X Le Mans - Campeonato Frances/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/05-12/Paris FC X Le Mans - Campeonato Frances/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-05",
+  "pasta": "Dezembro/05-12/Rodina X CSKA - Campeonato Russo",
+  "confronto": "Rodina X CSKA",
+  "campeonato": "Campeonato Russo",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/05-12/Rodina X CSKA - Campeonato Russo/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/05-12/Rodina X CSKA - Campeonato Russo/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/05-12/Rodina X CSKA - Campeonato Russo/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/05-12/Rodina X CSKA - Campeonato Russo/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-06",
+  "pasta": "Dezembro/06-12/2-CAMPEONATO ALEMÃO Schalke 04 x Borussia Dortmund",
+  "confronto": "CAMPEONATO ALEMÃO Schalke 04 x Borussia Dortmund",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/06-12/2-CAMPEONATO ALEMÃO Schalke 04 x Borussia Dortmund/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/06-12/2-CAMPEONATO ALEMÃO Schalke 04 x Borussia Dortmund/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/06-12/2-CAMPEONATO ALEMÃO Schalke 04 x Borussia Dortmund/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/06-12/2-CAMPEONATO ALEMÃO Schalke 04 x Borussia Dortmund/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-06",
+  "pasta": "Dezembro/06-12/1-CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Final Feminina",
+  "confronto": "CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Final Feminina",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/06-12/1-CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Final Feminina/hat-ao-vivo.jpg",
+   "live-mob": "Dezembro/06-12/1-CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Final Feminina/hat-mb-ao-vivo.jpg",
+   "pre-mob": "Dezembro/06-12/1-CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Final Feminina/hat-mb-pré.jpg",
+   "pre-desk": "Dezembro/06-12/1-CIRCUITO BRASILEIRO DE VÔLEI DE PRAIA Etapa de Itapema Final Feminina/hat-pre-jogo.jpg"
+  }
+ },
+ {
+  "data": "2026-12-06",
+  "pasta": "Dezembro/06-12/3-LIGA NACIONAL DE FUTSAL - SILVER Final Vasco da Gama x Chopinzinho",
+  "confronto": "SILVER Final Vasco da Gama x Chopinzinho",
+  "campeonato": "LIGA NACIONAL DE FUTSAL",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/06-12/3-LIGA NACIONAL DE FUTSAL - SILVER Final Vasco da Gama x Chopinzinho/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/06-12/3-LIGA NACIONAL DE FUTSAL - SILVER Final Vasco da Gama x Chopinzinho/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/06-12/3-LIGA NACIONAL DE FUTSAL - SILVER Final Vasco da Gama x Chopinzinho/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/06-12/3-LIGA NACIONAL DE FUTSAL - SILVER Final Vasco da Gama x Chopinzinho/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-06",
+  "pasta": "Dezembro/06-12/4-SKATEBOARD STU PRO TOUR RIO 2026 Final Street e Park Masculino",
+  "confronto": "SKATEBOARD STU PRO TOUR RIO 2026 Final Street e Park Masculino",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/06-12/4-SKATEBOARD STU PRO TOUR RIO 2026 Final Street e Park Masculino/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/06-12/4-SKATEBOARD STU PRO TOUR RIO 2026 Final Street e Park Masculino/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/06-12/4-SKATEBOARD STU PRO TOUR RIO 2026 Final Street e Park Masculino/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/06-12/4-SKATEBOARD STU PRO TOUR RIO 2026 Final Street e Park Masculino/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-07",
+  "pasta": "Dezembro/07-12/DESAFIO INTERNACIONAL DE FUTSAL Jogo das Lendas Brasil x Polônia",
+  "confronto": "DESAFIO INTERNACIONAL DE FUTSAL Jogo das Lendas Brasil x Polônia",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/07-12/DESAFIO INTERNACIONAL DE FUTSAL Jogo das Lendas Brasil x Polônia/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/07-12/DESAFIO INTERNACIONAL DE FUTSAL Jogo das Lendas Brasil x Polônia/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/07-12/DESAFIO INTERNACIONAL DE FUTSAL Jogo das Lendas Brasil x Polônia/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/07-12/DESAFIO INTERNACIONAL DE FUTSAL Jogo das Lendas Brasil x Polônia/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-08",
+  "pasta": "Dezembro/08-12/1-LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Galatasaray x Panathinaikos",
+  "confronto": "LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Galatasaray x Panathinaikos",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/08-12/1-LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Galatasaray x Panathinaikos/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/08-12/1-LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Galatasaray x Panathinaikos/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/08-12/1-LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Galatasaray x Panathinaikos/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/08-12/1-LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Galatasaray x Panathinaikos/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-08",
+  "pasta": "Dezembro/08-12/2-LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Lube x Trentino",
+  "confronto": "LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Lube x Trentino",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/08-12/2-LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Lube x Trentino/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/08-12/2-LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Lube x Trentino/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/08-12/2-LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Lube x Trentino/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/08-12/2-LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Lube x Trentino/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-09",
+  "pasta": "Dezembro/09-12/LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Perugia X Dinamo Bucareste",
+  "confronto": "LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Perugia X Dinamo Bucareste",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/09-12/LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Perugia X Dinamo Bucareste/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/09-12/LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Perugia X Dinamo Bucareste/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/09-12/LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Perugia X Dinamo Bucareste/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/09-12/LIGA DOS CAMPEÕES DE VÔLEI MASCULINO Perugia X Dinamo Bucareste/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-10",
+  "pasta": "Dezembro/10-12",
+  "confronto": "Outras peças",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/10-12/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/10-12/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/10-12/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/10-12/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-11",
+  "pasta": "Dezembro/11-12/Al Ittihad X Al Ahli",
+  "confronto": "Al Ittihad X Al Ahli",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/11-12/Al Ittihad X Al Ahli/ao-vivo-desk.png",
+   "live-mob": "Dezembro/11-12/Al Ittihad X Al Ahli/ao-vivo-mb.png",
+   "pre-desk": "Dezembro/11-12/Al Ittihad X Al Ahli/pre-jogo-desk.png",
+   "pre-mob": "Dezembro/11-12/Al Ittihad X Al Ahli/pre-jogo-mb.png"
+  }
+ },
+ {
+  "data": "2026-12-11",
+  "pasta": "Dezembro/11-12/Al Kholood X Al Hillal",
+  "confronto": "Al Kholood X Al Hillal",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/11-12/Al Kholood X Al Hillal/ao-vivo-desk.png",
+   "live-mob": "Dezembro/11-12/Al Kholood X Al Hillal/ao-vivo-mb.png",
+   "pre-desk": "Dezembro/11-12/Al Kholood X Al Hillal/pre-jogo-desk.png",
+   "pre-mob": "Dezembro/11-12/Al Kholood X Al Hillal/pre-jogo-mb.png"
+  }
+ },
+ {
+  "data": "2026-12-11",
+  "pasta": "Dezembro/11-12/EUROLIGA DE BASQUETE Panathinaikos x Ol",
+  "confronto": "EUROLIGA DE BASQUETE Panathinaikos x Ol",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/11-12/EUROLIGA DE BASQUETE Panathinaikos x Ol/ao-vivo-desk.png",
+   "live-mob": "Dezembro/11-12/EUROLIGA DE BASQUETE Panathinaikos x Ol/ao-vivo-mb.png",
+   "pre-desk": "Dezembro/11-12/EUROLIGA DE BASQUETE Panathinaikos x Ol/pre-jogo-desk.png",
+   "pre-mob": "Dezembro/11-12/EUROLIGA DE BASQUETE Panathinaikos x Ol/pre-jogo-mb.png"
+  }
+ },
+ {
+  "data": "2026-12-12",
+  "pasta": "Dezembro/12-12/Borussia X Augsburg - Campeonato Alemao",
+  "confronto": "Borussia X Augsburg",
+  "campeonato": "Campeonato Alemao",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/12-12/Borussia X Augsburg - Campeonato Alemao/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/12-12/Borussia X Augsburg - Campeonato Alemao/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/12-12/Borussia X Augsburg - Campeonato Alemao/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/12-12/Borussia X Augsburg - Campeonato Alemao/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-12",
+  "pasta": "Dezembro/12-12/Chelsea X London - Inglês Feminino",
+  "confronto": "Chelsea X London",
+  "campeonato": "Inglês Feminino",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/12-12/Chelsea X London - Inglês Feminino/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/12-12/Chelsea X London - Inglês Feminino/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/12-12/Chelsea X London - Inglês Feminino/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/12-12/Chelsea X London - Inglês Feminino/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-12",
+  "pasta": "Dezembro/12-12/Joinville X Magnus - LNF (final)",
+  "confronto": "Joinville X Magnus",
+  "campeonato": "LNF (final)",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/12-12/Joinville X Magnus - LNF (final)/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/12-12/Joinville X Magnus - LNF (final)/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/12-12/Joinville X Magnus - LNF (final)/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/12-12/Joinville X Magnus - LNF (final)/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-12",
+  "pasta": "Dezembro/12-12/PSG X Paris FC (16-30) - Frances",
+  "confronto": "PSG X Paris FC (16-30)",
+  "campeonato": "Frances",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/12-12/PSG X Paris FC (16-30) - Frances/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/12-12/PSG X Paris FC (16-30) - Frances/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/12-12/PSG X Paris FC (16-30) - Frances/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/12-12/PSG X Paris FC (16-30) - Frances/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-12",
+  "pasta": "Dezembro/12-12/NBB - São José x Flamengo",
+  "confronto": "São José x Flamengo",
+  "campeonato": "NBB",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/12-12/NBB - São José x Flamengo/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/12-12/NBB - São José x Flamengo/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/12-12/NBB - São José x Flamengo/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/12-12/NBB - São José x Flamengo/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-13",
+  "pasta": "Dezembro/13-12/BASQUETE 3X3 FIBA WORLD TOUR",
+  "confronto": "BASQUETE 3X3 FIBA WORLD TOUR",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/13-12/BASQUETE 3X3 FIBA WORLD TOUR/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/13-12/BASQUETE 3X3 FIBA WORLD TOUR/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/13-12/BASQUETE 3X3 FIBA WORLD TOUR/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/13-12/BASQUETE 3X3 FIBA WORLD TOUR/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-13",
+  "pasta": "Dezembro/13-12/Crystal Palace x Manchester City - Inglês Feminino",
+  "confronto": "Crystal Palace x Manchester City",
+  "campeonato": "Inglês Feminino",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/13-12/Crystal Palace x Manchester City - Inglês Feminino/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/13-12/Crystal Palace x Manchester City - Inglês Feminino/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/13-12/Crystal Palace x Manchester City - Inglês Feminino/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/13-12/Crystal Palace x Manchester City - Inglês Feminino/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-13",
+  "pasta": "Dezembro/13-12/Hoffenheim x Bayern de Munique - Campeonato Alemao",
+  "confronto": "Hoffenheim x Bayern de Munique",
+  "campeonato": "Campeonato Alemao",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/13-12/Hoffenheim x Bayern de Munique - Campeonato Alemao/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/13-12/Hoffenheim x Bayern de Munique - Campeonato Alemao/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/13-12/Hoffenheim x Bayern de Munique - Campeonato Alemao/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/13-12/Hoffenheim x Bayern de Munique - Campeonato Alemao/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-13",
+  "pasta": "Dezembro/13-12/Lorient X Lille -Campeonato Frances",
+  "confronto": "Lorient X Lille -Campeonato Frances",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/13-12/Lorient X Lille -Campeonato Frances/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/13-12/Lorient X Lille -Campeonato Frances/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/13-12/Lorient X Lille -Campeonato Frances/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/13-12/Lorient X Lille -Campeonato Frances/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-13",
+  "pasta": "Dezembro/13-12/Lyon X Olympique -Campeonato Frances - Copia",
+  "confronto": "Lyon X Olympique -Campeonato Frances",
+  "campeonato": "Copia",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/13-12/Lyon X Olympique -Campeonato Frances - Copia/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/13-12/Lyon X Olympique -Campeonato Frances - Copia/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/13-12/Lyon X Olympique -Campeonato Frances - Copia/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/13-12/Lyon X Olympique -Campeonato Frances - Copia/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-15",
+  "pasta": "Dezembro/15-12/EUROLIGA DE BASQUETE Valencia x Dubai",
+  "confronto": "EUROLIGA DE BASQUETE Valencia x Dubai",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/15-12/EUROLIGA DE BASQUETE Valencia x Dubai/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/15-12/EUROLIGA DE BASQUETE Valencia x Dubai/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/15-12/EUROLIGA DE BASQUETE Valencia x Dubai/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/15-12/EUROLIGA DE BASQUETE Valencia x Dubai/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-15",
+  "pasta": "Dezembro/15-12/LIGA DOS CAMPEÕES DE VÔLEI FEMININO Galatasaray x Voluntari",
+  "confronto": "LIGA DOS CAMPEÕES DE VÔLEI FEMININO Galatasaray x Voluntari",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/15-12/LIGA DOS CAMPEÕES DE VÔLEI FEMININO Galatasaray x Voluntari/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/15-12/LIGA DOS CAMPEÕES DE VÔLEI FEMININO Galatasaray x Voluntari/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/15-12/LIGA DOS CAMPEÕES DE VÔLEI FEMININO Galatasaray x Voluntari/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/15-12/LIGA DOS CAMPEÕES DE VÔLEI FEMININO Galatasaray x Voluntari/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-16",
+  "pasta": "Dezembro/16-12/Al Fayha X Al Nassr - Campeonato Saudita",
+  "confronto": "Al Fayha X Al Nassr",
+  "campeonato": "Campeonato Saudita",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/16-12/Al Fayha X Al Nassr - Campeonato Saudita/AO-VIVO-DESK.jpg",
+   "live-mob": "Dezembro/16-12/Al Fayha X Al Nassr - Campeonato Saudita/AO-VIVO-MB.jpg",
+   "pre-desk": "Dezembro/16-12/Al Fayha X Al Nassr - Campeonato Saudita/PRE-JOGO-DESK.jpg",
+   "pre-mob": "Dezembro/16-12/Al Fayha X Al Nassr - Campeonato Saudita/PRÉ-JOGO-MB.jpg"
+  }
+ },
+ {
+  "data": "2026-12-16",
+  "pasta": "Dezembro/16-12/Cruzeiro X Mogi - NBB - Novo Basquete Brasil",
+  "confronto": "Cruzeiro X Mogi",
+  "campeonato": "NBB · Novo Basquete Brasil",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/16-12/Cruzeiro X Mogi - NBB - Novo Basquete Brasil/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/16-12/Cruzeiro X Mogi - NBB - Novo Basquete Brasil/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/16-12/Cruzeiro X Mogi - NBB - Novo Basquete Brasil/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/16-12/Cruzeiro X Mogi - NBB - Novo Basquete Brasil/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-16",
+  "pasta": "Dezembro/16-12/Novara X Dresdner - CHAMPIONS LEAGUE DE VÔLEI FEMININO",
+  "confronto": "Novara X Dresdner",
+  "campeonato": "CHAMPIONS LEAGUE DE VÔLEI FEMININO",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/16-12/Novara X Dresdner - CHAMPIONS LEAGUE DE VÔLEI FEMININO/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/16-12/Novara X Dresdner - CHAMPIONS LEAGUE DE VÔLEI FEMININO/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/16-12/Novara X Dresdner - CHAMPIONS LEAGUE DE VÔLEI FEMININO/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/16-12/Novara X Dresdner - CHAMPIONS LEAGUE DE VÔLEI FEMININO/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-17",
+  "pasta": "Dezembro/17-12/CAMPEONATO SAUDITA Al Hilal x Abha",
+  "confronto": "CAMPEONATO SAUDITA Al Hilal x Abha",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/17-12/CAMPEONATO SAUDITA Al Hilal x Abha/AO-VIVO-DESK.jpg",
+   "live-mob": "Dezembro/17-12/CAMPEONATO SAUDITA Al Hilal x Abha/AO-VIVO-MB.jpg",
+   "pre-desk": "Dezembro/17-12/CAMPEONATO SAUDITA Al Hilal x Abha/PRE-JOGO-DESK.jpg",
+   "pre-mob": "Dezembro/17-12/CAMPEONATO SAUDITA Al Hilal x Abha/PRÉ-JOGO-MB.jpg"
+  }
+ },
+ {
+  "data": "2026-12-17",
+  "pasta": "Dezembro/17-12/LIGA DOS CAMPEÕES DE VÔLEI FEMININO Milano x Fenerbahce",
+  "confronto": "LIGA DOS CAMPEÕES DE VÔLEI FEMININO Milano x Fenerbahce",
+  "campeonato": "",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/17-12/LIGA DOS CAMPEÕES DE VÔLEI FEMININO Milano x Fenerbahce/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/17-12/LIGA DOS CAMPEÕES DE VÔLEI FEMININO Milano x Fenerbahce/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/17-12/LIGA DOS CAMPEÕES DE VÔLEI FEMININO Milano x Fenerbahce/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/17-12/LIGA DOS CAMPEÕES DE VÔLEI FEMININO Milano x Fenerbahce/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-17",
+  "pasta": "Dezembro/17-12/NBB - NOVO BASQUETE BRASIL Botafogo x Corinthians",
+  "confronto": "NOVO BASQUETE BRASIL Botafogo x Corinthians",
+  "campeonato": "NBB",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/17-12/NBB - NOVO BASQUETE BRASIL Botafogo x Corinthians/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/17-12/NBB - NOVO BASQUETE BRASIL Botafogo x Corinthians/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/17-12/NBB - NOVO BASQUETE BRASIL Botafogo x Corinthians/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/17-12/NBB - NOVO BASQUETE BRASIL Botafogo x Corinthians/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-18",
+  "pasta": "Dezembro/18-12/NBB - NOVO BASQUETE BRASIL Botafogo x Corinthians",
+  "confronto": "NOVO BASQUETE BRASIL Botafogo x Corinthians",
+  "campeonato": "NBB",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/18-12/NBB - NOVO BASQUETE BRASIL Botafogo x Corinthians/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/18-12/NBB - NOVO BASQUETE BRASIL Botafogo x Corinthians/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/18-12/NBB - NOVO BASQUETE BRASIL Botafogo x Corinthians/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/18-12/NBB - NOVO BASQUETE BRASIL Botafogo x Corinthians/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-18",
+  "pasta": "Dezembro/18-12/Wender Bremen X Hamburgo (13-30) - Alemao",
+  "confronto": "Wender Bremen X Hamburgo (13-30)",
+  "campeonato": "Alemao",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/18-12/Wender Bremen X Hamburgo (13-30) - Alemao/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/18-12/Wender Bremen X Hamburgo (13-30) - Alemao/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/18-12/Wender Bremen X Hamburgo (13-30) - Alemao/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/18-12/Wender Bremen X Hamburgo (13-30) - Alemao/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-19",
+  "pasta": "Dezembro/19-12/Aston X London - Inglês Feminino",
+  "confronto": "Aston X London",
+  "campeonato": "Inglês Feminino",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/19-12/Aston X London - Inglês Feminino/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/19-12/Aston X London - Inglês Feminino/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/19-12/Aston X London - Inglês Feminino/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/19-12/Aston X London - Inglês Feminino/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-19",
+  "pasta": "Dezembro/19-12/RB Leipzig x Borussia Dortmund (14-30) - Campeonato Alemão",
+  "confronto": "RB Leipzig x Borussia Dortmund (14-30)",
+  "campeonato": "Campeonato Alemão",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/19-12/RB Leipzig x Borussia Dortmund (14-30) - Campeonato Alemão/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/19-12/RB Leipzig x Borussia Dortmund (14-30) - Campeonato Alemão/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/19-12/RB Leipzig x Borussia Dortmund (14-30) - Campeonato Alemão/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/19-12/RB Leipzig x Borussia Dortmund (14-30) - Campeonato Alemão/pre-jogo-mb.jpg"
+  }
+ },
+ {
+  "data": "2026-12-20",
+  "pasta": "Dezembro/20-12/Al Nassr x Al Kholood - SuperCopa Saudita",
+  "confronto": "Al Nassr x Al Kholood",
+  "campeonato": "SuperCopa Saudita",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/20-12/Al Nassr x Al Kholood - SuperCopa Saudita/AO-VIVO-DESK.jpg",
+   "live-mob": "Dezembro/20-12/Al Nassr x Al Kholood - SuperCopa Saudita/AO-VIVO-MB.jpg",
+   "pre-desk": "Dezembro/20-12/Al Nassr x Al Kholood - SuperCopa Saudita/PRE-JOGO-DESK.jpg",
+   "pre-mob": "Dezembro/20-12/Al Nassr x Al Kholood - SuperCopa Saudita/PRÉ-JOGO-MB.jpg"
+  }
+ },
+ {
+  "data": "2026-12-20",
+  "pasta": "Dezembro/20-12/Manchester City x Everton - Inglês Feminino",
+  "confronto": "Manchester City x Everton",
+  "campeonato": "Inglês Feminino",
+  "hora": "",
+  "versoes": [
+   "pre",
+   "live"
+  ],
+  "src": {
+   "live-desk": "Dezembro/20-12/Manchester City x Everton - Inglês Feminino/ao-vivo-desk.jpg",
+   "live-mob": "Dezembro/20-12/Manchester City x Everton - Inglês Feminino/ao-vivo-mb.jpg",
+   "pre-desk": "Dezembro/20-12/Manchester City x Everton - Inglês Feminino/pre-jogo-desk.jpg",
+   "pre-mob": "Dezembro/20-12/Manchester City x Everton - Inglês Feminino/pre-jogo-mb.jpg"
   }
  }
 ];
