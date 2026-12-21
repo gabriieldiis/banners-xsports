@@ -177,3 +177,27 @@ footer{padding:28px 0 44px;color:var(--muted);font-size:14px}
   .lb-prev,.lb-next{top:auto;bottom:20px;transform:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---------- Logo da barra volta ao início ---------- */
+.d-home{flex:none;display:flex;align-items:center}
+
+/* ---------- Página inicial (mês e ano) ---------- */
+.home{min-height:100vh;display:flex;flex-direction:column}
+.home-hero{background:linear-gradient(120deg,var(--red) 0%,var(--red-deep) 100%);color:#fff;padding:36px 0 72px}
+.home-hero .d-logo{height:28px}
+.home-hero h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,72px);line-height:1;text-transform:uppercase;margin-top:40px}
+.home-hero p{margin-top:10px;font-size:18px;opacity:.9;max-width:560px}
+.home-main{flex:1;margin-top:-40px;padding-bottom:64px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 24px 50px -34px rgba(27,34,66,.5)}
+.years{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.year{padding:10px 22px;border-radius:99px;border:1px solid var(--line);font-family:var(--cond);font-weight:700;font-size:22px;color:var(--navy);transition:background .15s}
+.year:hover{background:var(--mist)}
+.year[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.month{position:relative;display:flex;flex-direction:column;gap:4px;padding:20px;border-radius:18px;background:var(--mist);text-decoration:none;color:var(--navy);border:2px solid transparent;transition:transform .15s,border-color .15s,background .15s}
+.month:hover{transform:translateY(-2px);border-color:var(--red);background:var(--red-soft)}
+.month .mn{font-family:var(--display);font-size:28px;line-height:1.05;text-transform:uppercase}
+.month .mc{font-size:14px;color:var(--muted)}
+.month.now::after{content:"Mês atual";position:absolute;top:14px;right:14px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--red)}
+.month.off{opacity:.45;pointer-events:none;background:transparent;border:2px dashed var(--line)}
+@media (max-width:600px){.wrap{padding-left:16px;padding-right:16px}.panel{padding:18px}.months{grid-template-columns:repeat(2,1fr);gap:10px}.month{padding:16px}.month .mn{font-size:22px}}
