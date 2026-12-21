@@ -7,32 +7,66 @@
 <title>Banners Xsports</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;700&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/home.css">
 </head>
-<body class="home">
-<header class="home-hero">
+<body>
+<header class="hero">
   <div class="wrap">
-    <img class="d-logo" src="https://img.kalunga.com.br/xsports/logo-xsports-branco-3.png" alt="Xsports">
-    <h1>Banners de jogos</h1>
-    <p>Escolha o ano e o mês para ver os banners da programação.</p>
+    <img class="logo" src="https://img.kalunga.com.br/xsports/logo-xsports-branco-3.png" alt="Xsports">
+    <div class="hero-body">
+      <div class="year-num" id="year-num" aria-live="polite"></div>
+      <div class="hero-side">
+        <div class="year-ctl">
+          <button class="arrow" id="y-prev" aria-label="Ano anterior">‹</button>
+          <span class="year-total" id="year-total"></span>
+          <button class="arrow" id="y-next" aria-label="Próximo ano">›</button>
+        </div>
+        <p class="hint">Escolha um mês. Cada barra é um dia e a altura mostra quantos jogos ele tem. Clique numa barra para ir direto ao dia.</p>
+      </div>
+    </div>
   </div>
 </header>
-<main class="wrap home-main">
-  <section class="panel" aria-label="Escolher ano e mês">
-    <div class="years" id="years" role="group" aria-label="Ano"></div>
-    <div class="months" id="months"></div>
+<main class="wrap">
+  <section class="search" aria-label="Buscar clube ou campeonato">
+    <div class="s-head">
+      <label class="s-title" for="q">Quando foi o último jogo?</label>
+      <div class="s-modes" role="group" aria-label="Buscar em">
+        <button data-modo="tudo" aria-pressed="true">Tudo</button>
+        <button data-modo="clube" aria-pressed="false">Clubes</button>
+        <button data-modo="camp" aria-pressed="false">Campeonatos</button>
+      </div>
+    </div>
+    <div class="s-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Digite o nome de um clube ou campeonato" autocomplete="off" enterkeyhint="search">
+      <button class="r-clear" hidden aria-label="Limpar busca">×</button>
+    </div>
+    <div class="s-ex">Por exemplo:
+      <button data-ex="Real Madrid">Real Madrid</button><button data-ex="PSG">PSG</button><button data-ex="Corinthians">Corinthians</button><button data-ex="NBB">NBB</button>
+    </div>
+    <div class="s-out" id="q-out" hidden></div>
   </section>
+  <section class="panel" id="panel-meses" aria-label="Meses do ano">
+    <ol class="months" id="months"></ol>
+  </section>
+  <a class="ref" href="https://football-logos.cc/pt/" target="_blank" rel="noopener noreferrer">
+    <span class="ref-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+    <span class="ref-txt"><b>Buscar logos de clubes</b><small>Football Logos reúne escudos de times de vários países, para achar os logos dos banners mais rápido.</small></span>
+    <span class="ref-go" aria-hidden="true">↗</span>
+  </a>
 </main>
 <script src="js/acervo.js"></script>
 <script src="js/semanas.js"></script>
+<script src="js/busca.js"></script>
 <script>
 const MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
 const pad = n => String(n).padStart(2, "0");
+const plural = (n, a, b) => n + " " + (n === 1 ? a : b);
 
-/* Conta jogos e dias por mês, juntando acervo.js e semanas.js (curadas) */
-const jogosPorData = {};
-(typeof ACERVO !== "undefined" ? ACERVO : []).forEach(a => { jogosPorData[a.data] = (jogosPorData[a.data] || 0) + 1; });
+/* Jogos por data: acervo.js + semanas.js (semanas curadas têm prioridade) */
+const porData = {};
+(typeof ACERVO !== "undefined" ? ACERVO : []).forEach(a => { porData[a.data] = (porData[a.data] || 0) + 1; });
 const curadas = {};
 (typeof SEMANAS !== "undefined" ? SEMANAS : []).forEach(sem => {
   const [y, m0] = sem.id.split("-").map(Number);
@@ -42,28 +76,54 @@ const curadas = {};
     curadas[k] = (curadas[k] || 0) + 1;
   });
 });
-Object.keys(curadas).forEach(k => { jogosPorData[k] = curadas[k]; });
+Object.assign(porData, curadas);
 
-const datas = Object.keys(jogosPorData).sort();
-const anos = [...new Set(datas.map(k => k.slice(0, 4)))].sort().reverse();
-const hoje = new Date(), anoHoje = String(hoje.getFullYear()), mesHoje = hoje.getMonth() + 1;
-let ano = anos.includes(anoHoje) ? anoHoje : anos[0];
+const datas = Object.keys(porData).sort();
+const anos = [...new Set(datas.map(k => k.slice(0, 4)))].sort();
+const agora = new Date(), hojeKey = agora.getFullYear() + "-" + pad(agora.getMonth() + 1) + "-" + pad(agora.getDate());
+let ano = anos.includes(String(agora.getFullYear())) ? String(agora.getFullYear()) : anos[anos.length - 1];
+let primeira = true;
 
 function pintar(){
-  document.getElementById("years").innerHTML = anos.map(a =>
-    `<button class="year" data-ano="${a}" aria-pressed="${a === ano}">${a}</button>`).join("");
-  document.getElementById("months").innerHTML = MESES.map((nome, i) => {
-    const prefixo = ano + "-" + pad(i + 1);
-    const dias = datas.filter(k => k.startsWith(prefixo));
-    const total = dias.reduce((s, k) => s + jogosPorData[k], 0);
-    const agora = ano === anoHoje && i + 1 === mesHoje;
-    if (!dias.length) return `<div class="month off" aria-disabled="true"><span class="mn">${nome}</span><span class="mc">Sem banners</span></div>`;
-    /* abre no dia de hoje se for o mês atual e houver jogos; senão no primeiro dia do mês */
-    const alvo = agora && jogosPorData[ano + "-" + pad(i + 1) + "-" + pad(hoje.getDate())] ? ano + "-" + pad(i + 1) + "-" + pad(hoje.getDate()) : dias[0];
-    return `<a class="month${agora ? " now" : ""}" href="jogos.html#${alvo}"><span class="mn">${nome}</span><span class="mc">${total} ${total === 1 ? "jogo" : "jogos"} em ${dias.length} ${dias.length === 1 ? "dia" : "dias"}</span></a>`;
+  document.getElementById("year-num").textContent = ano;
+  const i = anos.indexOf(ano);
+  document.getElementById("y-prev").disabled = i <= 0;
+  document.getElementById("y-next").disabled = i >= anos.length - 1;
+  const doAno = datas.filter(k => k.startsWith(ano));
+  const totalAno = doAno.reduce((s, k) => s + porData[k], 0);
+  document.getElementById("year-total").innerHTML = "<b>" + totalAno + "</b> jogos no ano";
+
+  /* altura da barra relativa ao dia mais cheio do ano */
+  const maximo = Math.max(1, ...doAno.map(k => porData[k]));
+
+  document.getElementById("months").innerHTML = MESES.map((nome, m) => {
+    const pref = ano + "-" + pad(m + 1);
+    const dias = doAno.filter(k => k.startsWith(pref));
+    const total = dias.reduce((s, k) => s + porData[k], 0);
+    const mesAtual = hojeKey.startsWith(pref);
+    const cls = "m " + (dias.length ? "on" : "off") + (primeira ? " first" : "");
+    if (!dias.length){
+      return `<li class="${cls}" style="--i:${m}"><div class="m-name">${nome}</div><div class="days" aria-hidden="true"></div><div class="m-count">Sem banners</div></li>`;
+    }
+    const alvo = mesAtual && porData[hojeKey] ? hojeKey : dias[0];
+    const nDias = new Date(Number(ano), m + 1, 0).getDate();
+    let barras = "";
+    for (let d = 1; d <= nDias; d++){
+      const k = pref + "-" + pad(d), n = porData[k] || 0;
+      if (!n){ barras += `<span class="d zero" aria-hidden="true"></span>`; continue; }
+      const h = Math.round(8 + (n / maximo) * 40);
+      barras += `<a class="d${k === hojeKey ? " today" : ""}" href="jogos.html#${k}" style="height:${h}px" aria-label="${d} de ${nome.toLowerCase()}, ${plural(n, "jogo", "jogos")}" title="${pad(d)}/${pad(m + 1)}: ${plural(n, "jogo", "jogos")}"></a>`;
+    }
+    return `<li class="${cls}" style="--i:${m}">
+      <div class="m-name"><a href="jogos.html#${alvo}">${nome}</a>${mesAtual ? '<span class="now">Mês atual</span>' : ""}</div>
+      <div class="days">${barras}</div>
+      <div class="m-count">${total} jogos<small>${plural(dias.length, "dia", "dias")}</small></div>
+    </li>`;
   }).join("");
+  primeira = false;
 }
-document.getElementById("years").onclick = e => { const b = e.target.closest("[data-ano]"); if (b){ ano = b.dataset.ano; pintar(); } };
+document.getElementById("y-prev").onclick = () => { ano = anos[anos.indexOf(ano) - 1]; pintar(); };
+document.getElementById("y-next").onclick = () => { ano = anos[anos.indexOf(ano) + 1]; pintar(); };
 pintar();
 </script>
 </body>
